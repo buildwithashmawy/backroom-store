@@ -7,10 +7,10 @@ export const site = {
   tagline: "Buy and rent production gear in Egypt",
   description:
     "BackRoom is a creative production marketplace in Egypt. Buy or rent cinema cameras, lenses, lighting, audio and grip, delivered across Cairo and Giza.",
-  legalName: "BackRoom for Creative Production Services LLC",
-  // Shown only once filled in, e.g. 'CR No. 123456' and 'Tax ID 123-456-789'.
-  commercialRegister: "",
-  taxId: "",
+  legalName: "BackRoom for Creative Production LLC",
+  legalNameArabic: "باكروم للانتاج الابداعي",
+  commercialRegister: "Commercial Register No. 271226",
+  taxId: "Tax ID\u00a0769-581-986",
   email: "contact@itsbackroom.com",
   phone: "+20 106 605 8105",
   whatsapp: "+20 106 605 8105",

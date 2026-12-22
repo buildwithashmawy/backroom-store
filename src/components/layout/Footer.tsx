@@ -61,7 +61,8 @@ export function Footer() {
       <div className="border-t border-line-subtle">
         <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 py-6 text-xs text-fg-muted sm:px-6 md:flex-row md:items-center md:justify-between lg:px-8">
           <p>
-            © {new Date().getFullYear()} {site.legalName}.{registration && ` ${registration}.`} Prices in Egyptian pounds (EGP).
+            © {new Date().getFullYear()} {site.legalName}.{registration && ` ${registration}.`}{' '}
+            <span lang="ar" dir="rtl">{site.legalNameArabic}</span>. Prices in Egyptian pounds (EGP).
           </p>
           <div className="flex items-center gap-3">
             <span>Secure payments by Paymob</span>

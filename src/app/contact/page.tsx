@@ -38,7 +38,8 @@ export default function ContactPage() {
             </li>
           ))}
           <li className="pt-2 text-sm text-fg-muted">
-            {[site.legalName, registration].filter(Boolean).join(' · ')}
+            <p>{[site.legalName, registration].filter(Boolean).join(' · ')}</p>
+            <p className="mt-1"><span lang="ar" dir="rtl">{site.legalNameArabic}</span></p>
           </li>
         </ul>
         <div className="rounded-2xl border border-line-subtle bg-bg-secondary p-6 sm:p-8">
