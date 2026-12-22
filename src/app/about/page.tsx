@@ -46,6 +46,7 @@ export default function AboutPage() {
               ["Phone", site.phone],
               ["Email", site.email],
               ["Company", site.legalName],
+              ["Arabic name", site.legalNameArabic],
               ["Registration", registration],
             ]
               .filter(([, v]) => v)
